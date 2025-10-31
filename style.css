@@ -1,0 +1,168 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background-color: #ffffff; 
+    color: #858578; 
+}
+header {
+    background-color: #e6d5c1; 
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Times, Times New Roman, serif;
+    font-size: 80px;
+    color: #785d56; 
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    font-family: Didot, serif;
+    text-decoration: none;
+    color: #785d56; 
+    font-size: 18px;
+}
+
+/* .banner {
+    background-color:#785d56 ;
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3b0822; 
+    font-size: 36px;
+    text-align: center;
+}
+.banner h2{
+    font-family: Times, Times New Roman, serif;
+    font-size: 50px;
+    color: #8f1d00;
+    text-align: ;
+} */
+.services {
+    background-color: #785d56; 
+    padding: 40px;
+    text-align: center;
+}
+
+.services .pai {
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1200px; 
+    margin: 0 auto;
+    text-align: left; 
+}
+
+.services .img, .services .texto {
+    flex: 1; 
+    min-width: 300px;
+}
+
+.services img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 0;
+}
+.services h2 {
+    font-size: 45px;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+    font-family: Times, Times New Roman, serif;
+}
+.services div p {
+    font-size: 25px; 
+    line-height: 1.6;
+    color: #f7f7f7;
+    margin-bottom: 10px;
+    font-family: Times, Times New Roman, serif;
+}
+.team {
+    background-color: #785d56; 
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+.team div {
+    text-align: center;
+}
+.team img {
+    width: 350px;
+    height: 350px;
+    margin-bottom: 10px;
+}
+.team p {
+    font-family: Times, Times New Roman, serif;
+    font-size: 27px;
+    color: #FFFFFF;
+}
+
+.contact {
+    background-color: #785d56; 
+    padding: 40px;
+    color: #0000FF; 
+}
+
+.contact input, .contact textarea {
+    display: block;
+    width: 80%;
+    max-width: 500px; 
+    margin: 0 auto 10px auto; 
+    padding: 10px;
+    border: 1px solid #785d56;
+    border-radius: 4px; 
+}
+.contact h2 {
+    font-size: 40px;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+    text-align: center;
+    font-family: Times, Times New Roman, serif;
+}
+.contact button {
+    background-color: #e6d5c1; /* Cor mais suave */
+    color: #785d56;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    display: block;
+    margin: 20px auto 0 auto; /* Centralizado */
+    transition: background-color 0.3s;
+    font-family: Times, Times New Roman, serif;
+}
+.contact button:hover {
+    background-color: #c9b4a4;
+}
+footer {
+    background-color: #e6d5c1;
+    text-align: center;
+    padding: 20px;
+    font-family: Times, Times New Roman, serif;
+    color: #785d56;
+}
+
+footer a {
+    color: #785d56;
+    text-decoration: none;
+    margin: 0 5px;
+    font-weight: bold;
+}
+@media (max-width: 768px) {
+    .services .pai {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .services .img {
+        margin-bottom: 20px; 
+    }
+}
